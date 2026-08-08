@@ -1,0 +1,6 @@
+{
+  "name": "SilverCare",
+  "description": "Digital prescription vault and AI health assistant web app for elderly patients",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
